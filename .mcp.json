@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lms": {
+      "type": "http",
+      "url": "${user_config.lms_url}/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.token}"
+      }
+    }
+  }
+}

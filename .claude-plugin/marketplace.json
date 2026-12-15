@@ -1,0 +1,15 @@
+{
+  "name": "ai-sdlc",
+  "description": "Tutor plugin for the AI SDLC learning app.",
+  "owner": {
+    "name": "scmurdock",
+    "url": "https://github.com/scmurdock"
+  },
+  "plugins": [
+    {
+      "name": "tutor",
+      "source": "./",
+      "description": "Study the AI SDLC lessons from the team LMS inside Claude Code."
+    }
+  ]
+}

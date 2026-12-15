@@ -1,0 +1,27 @@
+{
+  "name": "tutor",
+  "displayName": "AI SDLC tutor",
+  "description": "Teach the current LMS lesson in Claude Code and report study time.",
+  "author": {
+    "name": "scmurdock",
+    "url": "https://github.com/scmurdock"
+  },
+  "homepage": "https://github.com/scmurdock/ai-sdlc-plugin",
+  "repository": "https://github.com/scmurdock/ai-sdlc-plugin",
+  "license": "MIT",
+  "userConfig": {
+    "lms_url": {
+      "type": "string",
+      "title": "LMS address",
+      "description": "The learning app address. Leave the default to use the production site.",
+      "default": "https://ai-coaching-lms-zeta.vercel.app"
+    },
+    "token": {
+      "type": "string",
+      "title": "Personal access token",
+      "description": "Create this token on the LMS settings page. Claude Code keeps it in its credential store.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
