@@ -1,7 +1,7 @@
 {
   "name": "tutor",
   "displayName": "AI SDLC tutor",
-  "description": "Teach the current LMS lesson in Claude Code and report study time.",
+  "description": "Set goals and a plan, teach the current LMS lesson in Claude Code, and report study time.",
   "author": {
     "name": "scmurdock",
     "url": "https://github.com/scmurdock"
