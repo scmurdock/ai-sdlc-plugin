@@ -1,6 +1,6 @@
 # AI SDLC tutor plugin
 
-Claude Code plugin for the AI SDLC learning app. It teaches from the lesson the LMS returns, and the LMS records study time. The plugin holds no lesson content and no token.
+Claude Code plugin for the AI SDLC learning app. It can set goals and create a plan the same way as the LMS goals page, then teaches from the lesson the LMS returns. The LMS records study time. The plugin holds no lesson content and no token.
 
 The marketplace and the plugin are this repository. Installed copies follow `main`, because the plugin sets no version number.
 
@@ -35,6 +35,10 @@ The plugin repository is public and contains no secret.
 ## Update
 
 With auto-update turned on for the marketplace, Claude Code picks up a new commit on `main` when a session starts. Otherwise update the plugin from the `/plugin` panel.
+
+## Goals and plan
+
+If the engineer has not set goals yet, the tutor asks the same questions as the LMS goals page: up to three goals, an optional starting point, how they want to take part, weekly solo time, and difficulty. It reads the answers back, saves them only after the engineer confirms, and waits for the plan. Changing goals later works the same way. The goals page in the LMS still works, and both places save through the same rules.
 
 ## What gets recorded
 
