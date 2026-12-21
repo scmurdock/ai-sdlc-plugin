@@ -50,6 +50,8 @@ On each prompt, a hook sends the Claude Code session id and the project key. It 
 
 Project-work minutes are shown beside the weekly lesson minutes. They do not count toward the weekly lesson target. You can delete a project-work session on the plan page.
 
+Ask the tutor how your time compares with the plan. It reads this week's lesson minutes from the LMS and compares them with the weekly target from your goals. Those are the same minutes the plan page shows.
+
 The project key is the git remote. A GitHub remote is sent as `owner/repo`. Another host is sent as `host/path`. When the working tree has no remote, the key is the directory name.
 
 ## Check the plugin
