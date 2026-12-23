@@ -38,7 +38,7 @@ With auto-update turned on for the marketplace, Claude Code picks up a new commi
 
 ## Goals and plan
 
-If the engineer has not set goals yet, the tutor asks the same questions as the LMS goals page: up to three goals, where they are starting from, how they want to take part, weekly time, and difficulty. The starting point is required. Someone who takes part in the weekly session only still gets a plan that lists things to do. It reads the answers back, saves them only after the engineer confirms, and waits for the plan. Changing goals later works the same way. The goals page in the LMS still works, and both places save through the same rules.
+If the engineer has not set goals yet, the tutor asks the same questions as the LMS goals page: up to three goals, where they are starting from, the languages, frameworks, and other technologies they use, how they want to take part, weekly time, and difficulty. The starting point and the technology list are required. Someone who already has a plan can change the technology list and ask the tutor to regenerate a lesson. Someone who takes part in the weekly session only still gets a plan that lists things to do. It reads the answers back, saves them only after the engineer confirms, and waits for the plan. Changing goals later works the same way. The goals page in the LMS still works, and both places save through the same rules.
 
 When the engineer creates a plan or goes over goals and has no training project yet, the tutor asks them to search GitHub and choose at least one repository. The plan is not built until that repository is registered.
 
