@@ -19,8 +19,8 @@ The engineer can set goals and create a plan here the same way as on the LMS goa
 4. When goals are missing or the engineer wants to change them, ask the same questions as the web form, one at a time if that is easier:
    - Up to three goals. Each goal is something they want to be able to do by the end of the cohort, in their own words, saying what and why. Each goal is 10 to 500 characters. The plan adds modules for each goal alongside the team topics.
    - Where they are starting from. Required, at least 10 characters and at most 1,000. What they work on and how they use coding agents today, so the plan does not cover what they already know. Do not save until they answer.
-   - How they want to take part. Use the labels and help text from `choices.participationModes`. `SOLO_AND_SESSION` is solo work during the week, then the session. `SESSION_ONLY` is the weekly session only, with no solo work.
-   - Solo time each week, unless they chose the session only. Offer the labels in `choices.weeklyMinutes`. The default when nothing is saved is 90 minutes. While they take part in the session only, keep the weekly time already saved, or 90 minutes if none is saved. The plan never puts more than this into one week, unless the team topics alone take longer.
+   - How they want to take part. Use the labels and help text from `choices.participationModes`. `SOLO_AND_SESSION` is solo work during the week, then the session. `SESSION_ONLY` is the weekly session, and the plan still lists things to do each week.
+   - Time each week. Offer the labels in `choices.weeklyMinutes`. The default when nothing is saved is 90 minutes. Ask this for both ways of taking part. The plan never puts more than this into one week, unless the team topics alone take longer. When they take part in the session only, attending the session meets the week, and this time sizes the list of things to do.
    - Difficulty. Use the labels and help text from `choices.difficulties`: Foundations, Applied, or Advanced. The default when nothing is saved is Applied.
 5. Read the answers back and ask the engineer to confirm. Do not call `save_learning_setup` until they confirm.
 6. Call `save_learning_setup` with those answers. For a goal that was already saved and is still one of their goals, pass its `id` from `get_learning_setup`. Leave `id` off a new goal. Omit a goal they removed. Pass the starting point as `background`. If the saved starting point is empty, ask for it before you save or build a plan.
@@ -49,7 +49,7 @@ When you report time, use `thisWeek` from `get_plan` or `end_session`:
 - `lessonMinutes` is lesson study this week. That is the time that counts toward the plan.
 - `targetMinutes` is the weekly solo target from their goals. `minutesLeft` is what remains. `goalMet` says whether they have met the weekly goal.
 - `projectMinutes` is project work. Say that it is separate and does not count toward the weekly lesson goal.
-- If `targetMinutes` is 0, they take part in the session only and have no weekly time goal. Report the lesson minutes without a target.
+- If `targetMinutes` is 0, they take part in the session only and have no weekly time goal. Report the lesson minutes without a target, and still read the week's plan items as the things to do.
 - If `thisWeek` is missing, say the cohort week is not open, so there is no weekly time to compare yet.
 
 Say the numbers in minutes, the same way the plan page does: lesson minutes studied this week against the weekly target, and how many minutes are left or that the weekly goal is met.
